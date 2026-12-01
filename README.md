@@ -16,3 +16,10 @@ A machine learning regression project built with Python and Scikit-Learn to pred
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
+3. Run the Script or Notebook
+   Run your Python script or open your .ipynb notebook and execute the cells from top to bottom:
+   ```Bash
+   python student_score_predictor.py
+
+
+Developed by Arishta Jaiswal (Arishta06) as part of a Python and machine learning portfolio.
